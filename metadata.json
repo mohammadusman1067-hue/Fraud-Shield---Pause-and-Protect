@@ -1,0 +1,6 @@
+{
+  "name": "Pause & Protect",
+  "description": "Emergency scam intervention app helping elderly and non-technical Indian citizens pause, identify psychological manipulation, and verify safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

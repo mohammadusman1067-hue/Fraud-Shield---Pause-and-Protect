@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #FAF8F5;
+    --surface: #FFFFFF;
+    --surface-muted: #F3EFE8;
+    --ink: #141413;
+    --ink-muted: #4A4741;
+    --border-hairline: #E2DDD5;
+    --alert-red: #B91C1C;
+    --alert-red-soft: #FEF2F2;
+    --caution-amber: #B45309;
+    --caution-amber-soft: #FFFBEB;
+    --safe-teal: #0F766E;
+    --safe-teal-soft: #F0FDFA;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Sans Kannada", system-ui, -apple-system, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--canvas);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
